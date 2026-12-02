@@ -1,5 +1,5 @@
 ARG JENKINS_IMAGE=docker.io/jenkins/jenkins:2.580.3-jdk25
-ARG PLUGINS='kubernetes:4560.vc25b_83890c34 workflow-aggregator:608.v67378e9d3db_1 git:5.11.0 configuration-as-code:2151.va_012b_08f3cc4'
+ARG PLUGINS='kubernetes:4560.vc25b_83890c34 workflow-aggregator:608.v67378e9d3db_1 git:5.11.0 configuration-as-code:2153.v419360f1db_66'
 
 FROM $JENKINS_IMAGE
 ARG PLUGINS
